@@ -27,6 +27,12 @@
 - 「メンヘラは仕事奪われると病む」という要素を入れたい（長期休暇など）
     - 休みが入って最初は元気になる
     - 休み中に一定以上構わないと死ぬ
+    - （なにかしらに依存する）
+
+|休みが入って嬉しい|時間が立つと病む（なんかしらに依存する）|自傷行為をしだす|
+|:-:|:-:|:-:|
+|![image](https://github.com/omoushi/tamakonchi/wiki/images/long_vacation_start.png)|![image](https://github.com/omoushi/tamakonchi/wiki/images/long_vacation_inthemiddle.png)|![image](https://github.com/omoushi/tamakonchi/wiki/images/long_vacation_end.png)|
+
 - SNS依存
     - ほっておくとダイレクトメールに誰も構ってくれなくて死ぬ
     - スマホから目を離すまで構わないと死ぬ(何回かやらないと死ぬ)
