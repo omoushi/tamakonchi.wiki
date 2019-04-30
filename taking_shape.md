@@ -33,9 +33,6 @@
 |:-:|:-:|:-:|
 |![image](https://github.com/omoushi/tamakonchi/wiki/images/long_vacation_start.png)|![image](https://github.com/omoushi/tamakonchi/wiki/images/long_vacation_inthemiddle.png)|![image](https://github.com/omoushi/tamakonchi/wiki/images/long_vacation_end.png)|
 
-- SNS依存
-    - ほっておくとダイレクトメールに誰も構ってくれなくて死ぬ
-    - スマホから目を離すまで構わないと死ぬ(何回かやらないと死ぬ)
 - 包丁もって突然怒り出す
     - すぐ自尊心ボタン連打
     - 連打しないと死ぬ
