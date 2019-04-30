@@ -44,6 +44,11 @@
 - 浮気をほのめかす（男友達が多い）
     - 怒らないと死ぬ。怒りすぎても死ぬ
     - 特定のリズムで自尊心ボタンを押す
+
+|浮気をほのめかす|音楽が始まる|音楽に合わせて声をかける|
+|:-:|:-:|:-:|
+|![top](https://github.com/omoushi/tamakonchi/wiki/images/uwaki_start.png)|![died](https://github.com/omoushi/tamakonchi/wiki/images/uwaki_inthemiddle.png)|![died](https://github.com/omoushi/tamakonchi/wiki/images/uwaki_end.png)|
+
 - 鍋で晩御飯作って全部食べてと言う(つくしすぎてしまう)
     - 鍋をタップしないと死ぬ
     - 鍋をタップすると1日何もできなくなる
