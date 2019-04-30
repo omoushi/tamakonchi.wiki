@@ -36,6 +36,11 @@
 - 包丁もって突然怒り出す
     - すぐ自尊心ボタン連打
     - 連打しないと死ぬ
+
+|突然怒り出す|ボタン連打|喉を突いて死ぬ（画像なかった）|
+|:-:|:-:|:-:|
+|![image](https://github.com/omoushi/tamakonchi/wiki/images/angry_start.png)|![image](https://github.com/omoushi/tamakonchi/wiki/images/angry_inthemiddle.png)|![image](https://github.com/omoushi/tamakonchi/wiki/images/angry_end.png)|
+
 - 浮気をほのめかす（男友達が多い）
     - 怒らないと死ぬ。怒りすぎても死ぬ
     - 特定のリズムで自尊心ボタンを押す
